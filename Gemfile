@@ -29,7 +29,7 @@ gem 'pg' #PostgreSQL
 
 # Use puma as the app server
 #gem 'puma', '~> 7.0.3'
-gem 'puma', '~> 7.2.1'
+gem 'puma', '~> 7.2.3'
 
 gem 'bootstrap', '~> 5.3.3'
 
